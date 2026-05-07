@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a website inspired by PM International / FitLine, replicating the same color scheme and section layout as the reference site (https://www.fitline.com/de/de-de/products?sponsor=119021).",
+  "architectural_notes": [
+    "Reference site: https://www.fitline.com/de/de-de/products?sponsor=119021 — match colors, layout, and section structure of PM International / FitLine"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Bold lifestyle hero banner showing energetic people with health supplements and fitness lifestyle, wide cinematic composition, red color accents (hero-banner.dim_1920x800.png)\n- Product category card image for nutritional supplements line, clean white studio product photography style (category-nutrition.dim_600x400.png)\n- Product category card image for sports performance line, dynamic athletic imagery with red accents (category-sport.dim_600x400.png)\n- Product category card image for beauty and wellness line, clean elegant pastel tones (category-beauty.dim_600x400.png)\n- Product image for a red and white supplement canister bottle on white background (product-1.dim_400x400.png)\n- Product image for a red and white sports drink powder sachet pack on white background (product-2.dim_400x400.png)\n- Product image for a white supplement capsule blister pack on white background (product-3.dim_400x400.png)\n- Product image for a red and white energy bar box on white background (product-4.dim_400x400.png)\n- Product image for a white vitamin C effervescent tablet tube on white background (product-5.dim_400x400.png)\n- Product image for a white and red collagen beauty drink bottle on white background (product-6.dim_400x400.png)\n- Product image for a red and white omega-3 softgel bottle on white background (product-7.dim_400x400.png)\n- Product image for a white protein shake canister on white background with red label (product-8.dim_400x400.png)\n- Company logo mark: bold stylized red torch or flame icon on white background, modern minimal style (logo.dim_200x60.png)",
+  "existing_features": [
+    {
+      "id": "feature-implement-a-global-visual-theme-inspired-by-pm-international-fitline-primary-red-e2001a-or-close-match-white-backgrounds-dark-charcoal-black-text-and-accents-clean-sans-serif-typography-and-generous-whitespace-apply-this-theme-consistently-across-all-pages-and-components",
+      "title": "Implement a global visual theme inspired by PM International / FitLine: primary red (#E2001A or close match), white backgrounds, dark charcoal/black text and accents, clean sans-serif typography, and generous whitespace. Apply this theme consistently across all pages and components.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-sticky-top-navigation-header-with-a-logo-area-on-the-left-main-navigation-links-in-the-center-home-products-about-contact-and-icon-actions-on-the-right-search-icon-user-account-icon-shopping-cart-icon-with-badge-the-header-should-have-a-white-background-with-red-accent-on-active-hover-states-and-a-thin-bottom-border",
+      "title": "Create a sticky top navigation header with: a logo area on the left, main navigation links in the center (Home, Products, About, Contact), and icon actions on the right (search icon, user/account icon, shopping cart icon with badge). The header should have a white background with red accent on active/hover states and a thin bottom border.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-full-width-hero-banner-section-on-the-homepage-with-a-bold-headline-a-short-marketing-sub-headline-a-primary-red-call-to-action-button-shop-now-and-a-large-background-hero-image-the-layout-should-be-visually-impactful-similar-to-fitline-s-hero-section",
+      "title": "Build a full-width hero banner section on the homepage with a bold headline, a short marketing sub-headline, a primary red call-to-action button ('Shop Now'), and a large background hero image. The layout should be visually impactful, similar to FitLine's hero section.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-featured-categories-or-product-lines-section-below-the-hero-with-3-4-category-cards-arranged-in-a-horizontal-grid-each-card-has-a-category-image-a-category-title-e-g-fitline-basics-sport-beauty-and-a-view-all-link-cards-have-subtle-hover-elevation-effects",
+      "title": "Create a 'Featured Categories' or 'Product Lines' section below the hero with 3–4 category cards arranged in a horizontal grid. Each card has a category image, a category title (e.g., 'FitLine Basics', 'Sport', 'Beauty'), and a 'View All' link. Cards have subtle hover elevation effects.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-products-listing-page-reachable-from-the-navigation-and-hero-cta-the-page-includes-a-left-side-filter-panel-by-category-price-range-a-top-sort-bar-newest-price-low-to-high-etc-and-a-responsive-product-grid-3-columns-on-desktop-2-on-tablet-1-on-mobile-each-product-card-shows-an-image-product-name-short-description-price-and-an-add-to-cart-button-in-red",
+      "title": "Build a Products listing page reachable from the navigation and hero CTA. The page includes: a left-side filter panel (by category, price range), a top sort bar ('Newest', 'Price: Low to High', etc.), and a responsive product grid (3 columns on desktop, 2 on tablet, 1 on mobile). Each product card shows an image, product name, short description, price, and an 'Add to Cart' button in red.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-why-choose-us-or-benefits-section-on-the-homepage-with-3-4-icon-based-feature-highlights-e-g-quality-certified-free-shipping-expert-support-satisfaction-guarantee-each-highlight-has-an-icon-a-bold-title-and-a-short-description-the-section-uses-a-light-grey-background-to-visually-separate-it",
+      "title": "Add a 'Why Choose Us' or 'Benefits' section on the homepage with 3–4 icon-based feature highlights (e.g., 'Quality Certified', 'Free Shipping', 'Expert Support', 'Satisfaction Guarantee'). Each highlight has an icon, a bold title, and a short description. The section uses a light grey background to visually separate it.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-bestsellers-or-top-products-section-on-the-homepage-showing-4-product-cards-in-a-horizontal-row-pulled-from-the-backend-product-data-styled-consistently-with-the-products-listing-page-cards",
+      "title": "Create a 'Bestsellers' or 'Top Products' section on the homepage showing 4 product cards in a horizontal row, pulled from the backend product data, styled consistently with the products listing page cards.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-full-width-promotional-banner-section-between-page-sections-similar-to-fitline-s-mid-page-banners-with-a-red-or-dark-background-a-short-bold-promotional-headline-sub-text-and-a-white-outlined-cta-button",
+      "title": "Add a full-width promotional banner section between page sections (similar to FitLine's mid-page banners) with a red or dark background, a short bold promotional headline, sub-text, and a white outlined CTA button.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-footer-with-the-company-logo-and-a-short-tagline-on-the-left-navigation-link-columns-products-company-support-in-the-center-and-social-media-icon-links-facebook-instagram-youtube-on-the-right-the-footer-background-is-dark-charcoal-black-with-white-text",
+      "title": "Build a footer with: the company logo and a short tagline on the left; navigation link columns (Products, Company, Support) in the center; and social media icon links (Facebook, Instagram, YouTube) on the right. The footer background is dark charcoal/black with white text.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-static-images-hero-background-category-images-product-images-from-the-frontend-public-assets-generated-directory-as-img-src-references",
+      "title": "Render all generated static images (hero background, category images, product images) from the frontend/public/assets/generated directory as img src references.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Homepage layout inspired by FitLine/PM International with matching color scheme and section arrangement",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Products section replicating the FitLine products page layout and style",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Navigation/header replicating PM International style (logo placement, nav links, language/account icons)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Implement a Motoko backend actor that stores product data with fields: id, name, category, description, price (in cents), imageFilename, and isBestseller flag. Expose query functions: getAllProducts(), getProductsByCategory(category: Text), and getBestsellers(). Seed at least 8 sample products across 3 categories on first deploy.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "PM International FitLine Clone",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

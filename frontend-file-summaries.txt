@@ -1,0 +1,17 @@
+{
+  "frontend/src/index.css": "Global CSS with PM International / FitLine brand theme — primary red (oklch 0.48 0.22 25 ≈ #E2001A), white backgrounds, dark charcoal text, Inter font, and OKLCH color tokens for both light and dark modes.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with brand color tokens (brand-red, brand-dark, brand-charcoal, brand-grey), Inter font family, custom box shadows, and all existing shadcn/ui color mappings.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations — useGetAllProducts, useGetBestsellers, and useGetProductsByCategory — with proper actor dependency and cache invalidation.",
+  "frontend/src/App.tsx": "Root app with TanStack Router setup, layout shell (Header + Outlet + Footer), and routes for HomePage (/) and ProductsPage (/products).",
+  "frontend/src/components/Header.tsx": "Sticky top navigation header with logo, centered nav links (active/hover red states), right-side icons (search, account, cart), and a responsive mobile hamburger menu.",
+  "frontend/src/components/HeroBanner.tsx": "Full-width hero section with background image overlay, bold headline, marketing sub-text, and two CTA buttons (Shop Now + Discover More) navigating to /products.",
+  "frontend/src/components/FeaturedCategories.tsx": "Three-column responsive category cards grid (Nutrition, Sport, Beauty) with images, titles, descriptions, hover scale effects, and a section header.",
+  "frontend/src/components/BenefitsSection.tsx": "Light-grey benefits section with six icon-based feature highlight cards (Quality Certified, NTC Technology, Cologne List, Free Shipping, Natural Ingredients, Expert Support).",
+  "frontend/src/components/ProductCard.tsx": "Reusable product card component with image mapping from backend filenames to generated assets, price formatting in EUR, bestseller badge, category tag, and Add to Cart button.",
+  "frontend/src/components/BestsellersSection.tsx": "Homepage bestsellers section fetching top products from backend, displaying up to 4 product cards in a responsive grid with loading skeletons.",
+  "frontend/src/components/PromotionalBanner.tsx": "Full-width red promotional banner with bold headline, sub-text, and two CTA buttons (white outlined + white filled) with a decorative diagonal pattern overlay.",
+  "frontend/src/components/AthletesStrip.tsx": "Dark charcoal statistics strip showing four key brand metrics (1000+ Athletes, 1B+ Products, 45+ Countries, 30+ Years) with icons.",
+  "frontend/src/components/Footer.tsx": "Dark footer with logo, brand tagline, social media icons (Facebook, Instagram, YouTube), three link columns (Products, Company, Support), copyright, and caffeine.ai attribution.",
+  "frontend/src/pages/HomePage.tsx": "Homepage composing all sections in order: HeroBanner, FeaturedCategories, BenefitsSection, BestsellersSection, PromotionalBanner, AthletesStrip.",
+  "frontend/src/pages/ProductsPage.tsx": "Full products listing page with left sidebar filter panel (category, price slider, bestsellers toggle), top sort bar (5 sort options), responsive 3/2/1 column grid, loading skeletons, and empty state."
+}

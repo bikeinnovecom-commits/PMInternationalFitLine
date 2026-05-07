@@ -1,0 +1,252 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "PM International / FitLine-Inspired Marketing & Products Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Apply PM International / FitLine-inspired global theme with red primary color, white backgrounds, dark text, clean typography, and generous whitespace",
+      "acceptanceCriteria": [
+        "Primary action buttons and highlights use a bold red color (#E2001A or visually equivalent)",
+        "Backgrounds are predominantly white with light grey section dividers",
+        "Typography is a clean sans-serif font used consistently throughout",
+        "Color palette and style is coherent across all sections"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define CSS custom properties for the PM International / FitLine color palette: primary red (#E2001A), white backgrounds, dark charcoal/black text and accents. Set base typography to a clean sans-serif font family. Apply these variables globally to ensure consistent theming across the application."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme to include the PM International / FitLine brand colors: primary red as 'brand-red', charcoal/black for text, and light grey for section dividers. Configure the sans-serif font stack. This ensures Tailwind utility classes align with the brand identity."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create sticky top navigation header with logo, centered navigation links, and right-aligned icon actions",
+      "acceptanceCriteria": [
+        "Header is sticky and visible on scroll",
+        "Logo placeholder is displayed on the left",
+        "Navigation links are centered with hover state in red",
+        "Search, account, and cart icons are displayed on the right",
+        "Active nav link is visually distinguished with red underline or color"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Create a sticky header component with a white background and thin bottom border. Render the logo image from frontend/public/assets/generated/logo.dim_200x60.png on the left. Center the main navigation links (Home, Products, About, Contact) with red hover and active states. On the right, display search, user/account, and shopping cart icons with a cart badge. Use Tailwind sticky positioning and flexbox for layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Header component at the top of the App layout, above the main router outlet. Ensure the header remains sticky across all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build full-width hero banner section with headline, sub-headline, CTA button, and background image",
+      "acceptanceCriteria": [
+        "Hero section spans full viewport width",
+        "Contains a bold headline, sub-text, and a red CTA button",
+        "Hero background image is rendered from generated assets",
+        "CTA button links to the Products page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroBanner.tsx",
+          "operation": "create",
+          "description": "Create a full-width hero banner component with a bold headline, short marketing sub-headline, and a primary red 'Shop Now' CTA button. Set the background image using frontend/public/assets/generated/hero-banner.dim_1920x800.png. The CTA button should navigate to the Products page. Use flexbox or grid for centered text overlay and apply brand red to the button."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the HomePage component and render the HeroBanner component at the top. This page will also hold other homepage sections (categories, benefits, bestsellers, promotional banner). Structure the page with semantic sections for each content block."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and register the HomePage component as the root route ('/') in the router. Ensure the Header is rendered above the routed content."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Featured Categories section with 3–4 horizontal category cards, each with image, title, and link",
+      "acceptanceCriteria": [
+        "3 to 4 category cards displayed in a responsive horizontal grid",
+        "Each card shows an image, title, and a link",
+        "Hover state adds a subtle box shadow or scale effect",
+        "Section has a section title (e.g., 'Our Product Lines')"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FeaturedCategories.tsx",
+          "operation": "create",
+          "description": "Create a FeaturedCategories component displaying 3 to 4 category cards in a responsive horizontal grid (using CSS Grid or Flexbox). Each card renders a category image from frontend/public/assets/generated/category-nutrition.dim_600x400.png, category-sport.dim_600x400.png, category-beauty.dim_600x400.png, a category title (e.g., 'FitLine Basics', 'Sport', 'Beauty'), and a 'View All' link. Apply subtle hover effects (box shadow or scale). Include a section title such as 'Our Product Lines'."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Import and render the FeaturedCategories component below the HeroBanner section in the HomePage layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build Products listing page with filter panel, sort bar, and responsive product grid",
+      "acceptanceCriteria": [
+        "Products page is accessible via the main navigation",
+        "Filter panel renders category and price range filters",
+        "Sort bar allows ordering by at least 2 criteria",
+        "Product grid is responsive (3/2/1 columns)",
+        "Each card shows image, name, description, price, and an Add to Cart button",
+        "Sample product data (at least 8 products) is seeded in the backend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "create",
+          "description": "Create the ProductsPage component with a two-column layout: a left-side filter panel (category and price range filters) and a main content area with a top sort bar ('Newest', 'Price: Low to High', etc.) and a responsive product grid (3 columns on desktop, 2 on tablet, 1 on mobile). Fetch products using the getAllProducts() backend method. Render product cards with image (from frontend/public/assets/generated/product-1.dim_400x400.png through product-8.dim_400x400.png using the product's imageFilename field), name, description, price (formatted from cents), and a red 'Add to Cart' button. Apply filtering and sorting logic on the frontend based on user interaction."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and register the ProductsPage component as a route ('/products') in the router. Ensure the Header's 'Products' link and the hero CTA button both navigate to this route."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add Why Choose Us / Benefits section with 3–4 icon-based feature highlights",
+      "acceptanceCriteria": [
+        "Section contains 3 to 4 feature highlight cards in a horizontal row",
+        "Each card has an icon, title, and short description",
+        "Section background is light grey to differentiate from adjacent sections"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BenefitsSection.tsx",
+          "operation": "create",
+          "description": "Create a BenefitsSection component with a light grey background displaying 3 to 4 feature highlight cards in a horizontal row (responsive grid). Each card includes an icon (use placeholder SVG or icon library icons), a bold title (e.g., 'Quality Certified', 'Free Shipping', 'Expert Support', 'Satisfaction Guarantee'), and a short description. Style with Tailwind utilities for layout and typography."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Import and render the BenefitsSection component below the FeaturedCategories section on the HomePage."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create Bestsellers / Top Products section showing 4 product cards fetched from the backend",
+      "acceptanceCriteria": [
+        "Section displays 4 product cards horizontally",
+        "Products are fetched from the backend",
+        "Cards match the styling of the Products page cards",
+        "Section has a title such as 'Bestsellers'"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BestsellersSection.tsx",
+          "operation": "create",
+          "description": "Create a BestsellersSection component that fetches products using the getBestsellers() backend method. Display up to 4 product cards in a horizontal row (responsive grid). Reuse the product card styling from ProductsPage (image from frontend/public/assets/generated using the product's imageFilename field, name, description, price, and 'Add to Cart' button). Include a section title such as 'Bestsellers'."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Import and render the BestsellersSection component below the BenefitsSection on the HomePage."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add full-width promotional banner with red/dark background, headline, sub-text, and white outlined CTA button",
+      "acceptanceCriteria": [
+        "Banner spans full width with red or dark background",
+        "Contains headline, sub-text, and a CTA button",
+        "CTA button uses white outlined style contrasting against the dark background"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PromotionalBanner.tsx",
+          "operation": "create",
+          "description": "Create a PromotionalBanner component with a full-width red or dark background. Display a bold promotional headline, sub-text, and a white outlined CTA button. Use flexbox for centered content layout and apply brand red or dark charcoal background color."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Import and render the PromotionalBanner component below the BestsellersSection on the HomePage."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Build footer with logo/tagline, navigation link columns, and social media icons",
+      "acceptanceCriteria": [
+        "Footer has a dark background with white text",
+        "Logo and tagline are on the left column",
+        "At least 3 navigation link columns are present",
+        "Social media icons are displayed on the right",
+        "Footer is responsive and stacks columns on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create a Footer component with a dark charcoal/black background and white text. On the left, display the logo image from frontend/public/assets/generated/logo.dim_200x60.png and a short tagline. In the center, render at least 3 columns of navigation links (Products, Company, Support). On the right, display social media icons (Facebook, Instagram, YouTube) as links. Use CSS Grid or Flexbox for layout and ensure responsive stacking on mobile."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Footer component at the bottom of the App layout, below the main router outlet. Ensure the footer appears on all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Render all generated static images from frontend/public/assets/generated directory",
+      "acceptanceCriteria": [
+        "All image src attributes reference /assets/generated/<filename>",
+        "No broken image links at runtime"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroBanner.tsx",
+          "operation": "modify",
+          "description": "Ensure the hero background image src references /assets/generated/hero-banner.dim_1920x800.png. Verify the path is correct and the image renders without broken links."
+        },
+        {
+          "path": "frontend/src/components/FeaturedCategories.tsx",
+          "operation": "modify",
+          "description": "Ensure category card images reference /assets/generated/category-nutrition.dim_600x400.png, /assets/generated/category-sport.dim_600x400.png, and /assets/generated/category-beauty.dim_600x400.png. Verify all paths are correct and images render without broken links."
+        },
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure product card images reference /assets/generated/<imageFilename> using the product's imageFilename field from the backend (product-1.dim_400x400.png through product-8.dim_400x400.png). Verify all product images render without broken links."
+        },
+        {
+          "path": "frontend/src/components/BestsellersSection.tsx",
+          "operation": "modify",
+          "description": "Ensure bestseller product card images reference /assets/generated/<imageFilename> using the product's imageFilename field from the backend. Verify all images render without broken links."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Ensure the logo image references /assets/generated/logo.dim_200x60.png. Verify the path is correct and the logo renders without broken links."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Ensure the footer logo image references /assets/generated/logo.dim_200x60.png. Verify the path is correct and the logo renders without broken links."
+        }
+      ]
+    }
+  ]
+}

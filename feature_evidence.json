@@ -1,0 +1,200 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-a-global-visual-theme-inspired-by-pm-international-fitline-primary-red-e2001a-or-close-match-white-backgrounds-dark-charcoal-black-text-and-accents-clean-sans-serif-typography-and-generous-whitespace-apply-this-theme-consistently-across-all-pages-and-components",
+      "featureTitle": "Implement a global visual theme inspired by PM International / FitLine: primary red (#E2001A or close match), white backgrounds, dark charcoal/black text and accents, clean sans-serif typography, and generous whitespace. Apply this theme consistently across all pages and components.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-sticky-top-navigation-header-with-a-logo-area-on-the-left-main-navigation-links-in-the-center-home-products-about-contact-and-icon-actions-on-the-right-search-icon-user-account-icon-shopping-cart-icon-with-badge-the-header-should-have-a-white-background-with-red-accent-on-active-hover-states-and-a-thin-bottom-border",
+      "featureTitle": "Create a sticky top navigation header with: a logo area on the left, main navigation links in the center (Home, Products, About, Contact), and icon actions on the right (search icon, user/account icon, shopping cart icon with badge). The header should have a white background with red accent on active/hover states and a thin bottom border.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-full-width-hero-banner-section-on-the-homepage-with-a-bold-headline-a-short-marketing-sub-headline-a-primary-red-call-to-action-button-shop-now-and-a-large-background-hero-image-the-layout-should-be-visually-impactful-similar-to-fitline-s-hero-section",
+      "featureTitle": "Build a full-width hero banner section on the homepage with a bold headline, a short marketing sub-headline, a primary red call-to-action button ('Shop Now'), and a large background hero image. The layout should be visually impactful, similar to FitLine's hero section.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroBanner.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-featured-categories-or-product-lines-section-below-the-hero-with-3-4-category-cards-arranged-in-a-horizontal-grid-each-card-has-a-category-image-a-category-title-e-g-fitline-basics-sport-beauty-and-a-view-all-link-cards-have-subtle-hover-elevation-effects",
+      "featureTitle": "Create a 'Featured Categories' or 'Product Lines' section below the hero with 3–4 category cards arranged in a horizontal grid. Each card has a category image, a category title (e.g., 'FitLine Basics', 'Sport', 'Beauty'), and a 'View All' link. Cards have subtle hover elevation effects.",
+      "files": [
+        "frontend/src/components/FeaturedCategories.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-products-listing-page-reachable-from-the-navigation-and-hero-cta-the-page-includes-a-left-side-filter-panel-by-category-price-range-a-top-sort-bar-newest-price-low-to-high-etc-and-a-responsive-product-grid-3-columns-on-desktop-2-on-tablet-1-on-mobile-each-product-card-shows-an-image-product-name-short-description-price-and-an-add-to-cart-button-in-red",
+      "featureTitle": "Build a Products listing page reachable from the navigation and hero CTA. The page includes: a left-side filter panel (by category, price range), a top sort bar ('Newest', 'Price: Low to High', etc.), and a responsive product grid (3 columns on desktop, 2 on tablet, 1 on mobile). Each product card shows an image, product name, short description, price, and an 'Add to Cart' button in red.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ProductsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-why-choose-us-or-benefits-section-on-the-homepage-with-3-4-icon-based-feature-highlights-e-g-quality-certified-free-shipping-expert-support-satisfaction-guarantee-each-highlight-has-an-icon-a-bold-title-and-a-short-description-the-section-uses-a-light-grey-background-to-visually-separate-it",
+      "featureTitle": "Add a 'Why Choose Us' or 'Benefits' section on the homepage with 3–4 icon-based feature highlights (e.g., 'Quality Certified', 'Free Shipping', 'Expert Support', 'Satisfaction Guarantee'). Each highlight has an icon, a bold title, and a short description. The section uses a light grey background to visually separate it.",
+      "files": [
+        "frontend/src/components/BenefitsSection.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-bestsellers-or-top-products-section-on-the-homepage-showing-4-product-cards-in-a-horizontal-row-pulled-from-the-backend-product-data-styled-consistently-with-the-products-listing-page-cards",
+      "featureTitle": "Create a 'Bestsellers' or 'Top Products' section on the homepage showing 4 product cards in a horizontal row, pulled from the backend product data, styled consistently with the products listing page cards.",
+      "files": [
+        "frontend/src/components/BestsellersSection.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-full-width-promotional-banner-section-between-page-sections-similar-to-fitline-s-mid-page-banners-with-a-red-or-dark-background-a-short-bold-promotional-headline-sub-text-and-a-white-outlined-cta-button",
+      "featureTitle": "Add a full-width promotional banner section between page sections (similar to FitLine's mid-page banners) with a red or dark background, a short bold promotional headline, sub-text, and a white outlined CTA button.",
+      "files": [
+        "frontend/src/components/PromotionalBanner.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-footer-with-the-company-logo-and-a-short-tagline-on-the-left-navigation-link-columns-products-company-support-in-the-center-and-social-media-icon-links-facebook-instagram-youtube-on-the-right-the-footer-background-is-dark-charcoal-black-with-white-text",
+      "featureTitle": "Build a footer with: the company logo and a short tagline on the left; navigation link columns (Products, Company, Support) in the center; and social media icon links (Facebook, Instagram, YouTube) on the right. The footer background is dark charcoal/black with white text.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-all-generated-static-images-hero-background-category-images-product-images-from-the-frontend-public-assets-generated-directory-as-img-src-references",
+      "featureTitle": "Render all generated static images (hero background, category images, product images) from the frontend/public/assets/generated directory as img src references.",
+      "files": [
+        "frontend/src/components/BestsellersSection.tsx",
+        "frontend/src/components/FeaturedCategories.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/components/HeroBanner.tsx",
+        "frontend/src/pages/ProductsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

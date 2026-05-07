@@ -1,0 +1,4 @@
+{
+  "buildCommand": "vite build && pnpm run copy:env",
+  "outputDirectory": "dist"
+}
